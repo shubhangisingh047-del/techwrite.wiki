@@ -64,7 +64,7 @@ All concepts are explained using **simple language and structured tables** for e
 
 ---
 
-## 🎯 Documentation Goals
+## Documentation Goals
 
 | Goal | Description |
 |----|------------|
