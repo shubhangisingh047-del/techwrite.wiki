@@ -14,24 +14,7 @@ All concepts are explained using **simple language and structured tables** for e
 | Target Audience | Beginners with no prior Git experience |
 | Documentation Style | Simple explanations + tables |
 
-# Git & GitHub Beginner Guide (Table-Based Documentation)
-
-This document is designed for absolute beginners who want to understand Git and GitHub without being overwhelmed.  
-All concepts are explained using **simple language and structured tables** for easy reference.
-
 ---
-
-## Overview
-
-| Topic | Description |
-|------|-------------|
-| Git | A version control system that tracks changes in files |
-| GitHub | A platform that hosts Git repositories online |
-| Target Audience | Beginners with no prior Git experience |
-| Documentation Style | Simple explanations + tables |
-
----
-
 ## Git vs GitHub
 
 | Feature | Git | GitHub |
