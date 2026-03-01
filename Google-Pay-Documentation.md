@@ -60,14 +60,6 @@ User → Mobile App → API Gateway → Microservices → Banking APIs
 - Java / Kotlin SDK
 - Android SDK
 
-## Install Dependencies
-
-./gradlew build
-
-## Run the Application
-
-./gradlew installDebug
-
 # API Documentation
 
 ## Authentication API
@@ -87,12 +79,6 @@ Response:
   "token": "jwt-token",
   "userId": "12345"
 }
-
-## Transaction API
-
-GET /api/v1/transactions
-
-Returns transaction history for the user.
 
 # Payment Flow
 
@@ -133,10 +119,6 @@ Returns transaction history for the user.
 - Integration Testing
 - UI Testing
 - Security Testing
-
-## Run Tests
-
-./gradlew test
 
 # Deployment
 
