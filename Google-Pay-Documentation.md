@@ -60,12 +60,6 @@ User → Mobile App → API Gateway → Microservices → Banking APIs
 - Java / Kotlin SDK
 - Android SDK
 
-## Clone Repository
-
-git clone https://github.com/your-org/google-pay-app.git
-
-cd google-pay-app
-
 ## Install Dependencies
 
 ./gradlew build
